@@ -1,0 +1,59 @@
+{
+  "_comment": "EXAMPLE ONLY - every value below is made up to show the format. Do not copy it into places.json as a real place.",
+  "id": "cai-example-cafe",
+  "name": "EXAMPLE Café",
+  "localName": "كافيه مثال",
+  "cityId": "cairo",
+  "district": "Zamalek",
+  "category": "cafe",
+  "tags": ["Coffee", "Desserts"],
+  "featured": false,
+  "description": "EXAMPLE: one or two sentences written by the team in their own words.",
+  "address": "EXAMPLE: 12 Example St",
+  "lat": 30.0612,
+  "lng": 31.2197,
+  "images": ["assets/images/places/cai-example-cafe-1.jpg"],
+  "photoCredits": [
+    {
+      "path": "assets/images/places/cai-example-cafe-1.jpg",
+      "author": "EXAMPLE: name of the team member who took the photo",
+      "license": "Owned by the Yalla Go team",
+      "sourceUrl": "https://example.com/where-the-original-is",
+      "representative": false
+    }
+  ],
+  "rating": 4.3,
+  "reviewCount": 1250,
+  "ratingSource": "EXAMPLE: Google Maps, read by hand",
+  "ratingCheckedOn": "2026-12-20",
+  "openingHours": [
+    { "days": "Sat–Thu", "hours": "9 AM – 11 PM" },
+    { "days": "Fri", "hours": "1 PM – 11 PM" }
+  ],
+  "priceLevel": 2,
+  "avgPrice": 350,
+  "phone": "+201001234567",
+  "website": "https://example.com",
+  "menuUrl": "https://example.com/menu",
+  "menu": [
+    {
+      "id": "cai-example-cafe-m001",
+      "name": "EXAMPLE Turkish Coffee",
+      "description": "Single, medium sugar",
+      "price": 45,
+      "category": "Hot Drinks",
+      "type": "drink",
+      "image": null
+    }
+  ],
+  "menuSource": "EXAMPLE: official printed menu, photographed by the team",
+  "menuCheckedOn": "2026-12-20",
+  "menuNote": "EXAMPLE: Prices exclude 12% service.",
+  "source": {
+    "name": "EXAMPLE: Visited by the team",
+    "license": "Collected by the team",
+    "ref": null,
+    "url": null
+  },
+  "lastVerified": "2026-12-20"
+}

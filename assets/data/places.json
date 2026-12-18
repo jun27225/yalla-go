@@ -1,0 +1,4916 @@
+[
+  {
+    "id": "cai-abou-el-sid",
+    "name": "Abou El Sid",
+    "localName": "مطعم أبو السيد",
+    "cityId": "cairo",
+    "district": "Zamalek",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian"
+    ],
+    "featured": true,
+    "description": "Egyptian restaurant in Zamalek serving traditional Egyptian dishes. Opening hours and contact details come from OpenStreetMap; check the official website before visiting.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Ishaq Yacoub St",
+    "lat": 30.0594437,
+    "lng": 31.2242493,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "1 PM – 1 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 13:00-01:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20227359640",
+    "website": "https://www.abouelsid.com/",
+    "menuUrl": "https://www.abouelsid.com/FoodMenu",
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3796625093",
+      "url": "https://www.openstreetmap.org/node/3796625093"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-felfela",
+    "name": "Felfela",
+    "cityId": "cairo",
+    "district": "Downtown (Bab El Louk)",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian"
+    ],
+    "featured": false,
+    "description": "Long-established Egyptian restaurant in Downtown Cairo, close to Talaat Harb Street.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Atfet Mostafa Abou Heif",
+    "lat": 30.0465833,
+    "lng": 31.2381966,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "10 AM – 12 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 10:00-24:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20223900784",
+    "website": "https://felfelaegypt.com/",
+    "menuUrl": "https://felfelaegypt.com/menu/",
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/2789855480",
+      "url": "https://www.openstreetmap.org/node/2789855480"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-abou-tarek",
+    "name": "Koshary Abou Tarek",
+    "localName": "كشري أبو طارق",
+    "cityId": "cairo",
+    "district": "Downtown",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian",
+      "Koshary"
+    ],
+    "featured": true,
+    "description": "Well-known koshary restaurant on Champollion Street in Downtown Cairo, specialising in Egypt's classic dish of rice, lentils, pasta, tomato sauce and fried onions.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "40 Champollion St",
+    "lat": 30.0502503,
+    "lng": 31.2377312,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "way/767418990",
+      "url": "https://www.openstreetmap.org/way/767418990"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-maison-thomas",
+    "name": "Maison Thomas",
+    "cityId": "cairo",
+    "district": "Zamalek",
+    "category": "restaurant",
+    "tags": [
+      "Italian",
+      "Pizza"
+    ],
+    "featured": false,
+    "description": "Italian restaurant and deli in Zamalek known for pizza. OpenStreetMap lists it as open 24 hours.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "26th of July St",
+    "lat": 30.0591691,
+    "lng": 31.2241754,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201223692004",
+    "website": "https://www.maisonthomas.net/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/366467852",
+      "url": "https://www.openstreetmap.org/node/366467852"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-il-nilo",
+    "name": "il Nilo Garden City",
+    "cityId": "cairo",
+    "district": "Garden City",
+    "category": "restaurant",
+    "tags": [
+      "Italian"
+    ],
+    "featured": false,
+    "description": "Italian restaurant on the Nile Corniche in Garden City.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Corniche El Nil",
+    "lat": 30.0350517,
+    "lng": 31.2291239,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "9 AM – 2 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 09:00-02:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201117701113",
+    "website": "https://www.ilnilo.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/14189270914",
+      "url": "https://www.openstreetmap.org/node/14189270914"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-cafe-riche",
+    "name": "Café Riche",
+    "localName": "قهوة ريش",
+    "cityId": "cairo",
+    "district": "Downtown",
+    "category": "cafe",
+    "tags": [
+      "Historic",
+      "Coffee"
+    ],
+    "featured": true,
+    "description": "Historic café on Talaat Harb Street in Downtown Cairo, long associated with the city's writers, artists and intellectuals.",
+    "images": [
+      "assets/images/places/cai-cafe-riche-1.jpg",
+      "assets/images/places/cai-cafe-riche-2.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/cai-cafe-riche-1.jpg",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CairoCafeRiche.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/cai-cafe-riche-2.jpg",
+        "author": "Djehouty",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kairo_2019-11-04h.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Talaat Harb St",
+    "lat": 30.0469677,
+    "lng": 31.2382388,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201006042990",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/1262216203",
+      "url": "https://www.openstreetmap.org/node/1262216203"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-groppi",
+    "name": "Groppi",
+    "localName": "جروبي",
+    "cityId": "cairo",
+    "district": "Downtown",
+    "category": "cafe",
+    "tags": [
+      "Desserts",
+      "Historic"
+    ],
+    "featured": true,
+    "description": "Historic patisserie and café on Talaat Harb Square, part of the Groppi confectionery founded in Cairo by the Swiss-Italian Groppi family.",
+    "images": [
+      "assets/images/places/cai-groppi-1.jpg",
+      "assets/images/places/cai-groppi-2.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/cai-groppi-1.jpg",
+        "author": "Roland Unger",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:CairoTalaatHarbGroppiDetail.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/cai-groppi-2.jpg",
+        "author": "Wilrooij",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Café_Groppi_-_Inside_01.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Talaat Harb Square",
+    "lat": 30.0476018,
+    "lng": 31.2380692,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "7 AM – 1 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 07:00-01:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20223911871",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/1262216226",
+      "url": "https://www.openstreetmap.org/node/1262216226"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-el-fishawy",
+    "name": "El Fishawy Café",
+    "cityId": "cairo",
+    "district": "Khan El Khalili",
+    "category": "cafe",
+    "tags": [
+      "Traditional",
+      "Tea"
+    ],
+    "featured": true,
+    "description": "Traditional Cairo coffeehouse (ahwa) inside the Khan el-Khalili bazaar, famous for mint tea and its old mirrored interior.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Sekket Khan El Khalili",
+    "lat": 30.047287,
+    "lng": 31.2622867,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6807931386",
+      "url": "https://www.openstreetmap.org/node/6807931386"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-fornalia",
+    "name": "Fornalia Artisan Bakery & Café",
+    "cityId": "cairo",
+    "district": "Zamalek",
+    "category": "cafe",
+    "tags": [
+      "Bakery",
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Artisan bakery and café in Zamalek serving coffee, cakes and desserts (cuisine as listed on OpenStreetMap).",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Mohamed El Marashly St",
+    "lat": 30.0654495,
+    "lng": 31.2215833,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 1 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-01:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201022173376",
+    "website": "https://fornalia.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/14190068397",
+      "url": "https://www.openstreetmap.org/node/14190068397"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "cai-holm",
+    "name": "Holm Café",
+    "cityId": "cairo",
+    "district": "Zamalek",
+    "category": "cafe",
+    "tags": [
+      "Coffee",
+      "Cakes"
+    ],
+    "featured": false,
+    "description": "Café in Zamalek serving coffee and cakes.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Sheikh El Marsafy St",
+    "lat": 30.0565291,
+    "lng": 31.2226921,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 10:30 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-22:30",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": "https://www.holmcafe.com/",
+    "menuUrl": "https://www.holmcafe.com/pdf-menu",
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/12301787202",
+      "url": "https://www.openstreetmap.org/node/12301787202"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-khufus",
+    "name": "Khufu's Restaurant",
+    "cityId": "giza",
+    "district": "Al Haram",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian",
+      "Pyramid view"
+    ],
+    "featured": true,
+    "description": "Restaurant on the Giza Pyramids plateau with outdoor seating, serving breakfast and Egyptian dishes.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Pyramids Plateau",
+    "lat": 29.9782554,
+    "lng": 31.1242692,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "9 AM – 4 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 09:00-04:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201080058888",
+    "website": "https://khufus.com/",
+    "menuUrl": "https://khufus.com/menu/",
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/14189639348",
+      "url": "https://www.openstreetmap.org/node/14189639348"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-9-pyramids",
+    "name": "9 Pyramids Lounge",
+    "localName": "ناين بيراميدز لونج",
+    "cityId": "giza",
+    "district": "Al Haram",
+    "category": "restaurant",
+    "tags": [
+      "Pyramid view"
+    ],
+    "featured": false,
+    "description": "Lounge restaurant on the Giza Pyramids plateau overlooking the pyramids. OpenStreetMap has no opening hours or phone number for it.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Panorama point, Pyramids Plateau",
+    "lat": 29.9677542,
+    "lng": 31.1319077,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": "https://9pyramidslounge.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "way/1000072213",
+      "url": "https://www.openstreetmap.org/way/1000072213"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-al-gnani",
+    "name": "Al Gnani Al Demeshqi",
+    "cityId": "giza",
+    "district": "Dokki",
+    "category": "restaurant",
+    "tags": [
+      "Syrian",
+      "Shawarma"
+    ],
+    "featured": false,
+    "description": "Syrian food and shawarma at the Chill Out station on Al Dokki Street. OpenStreetMap lists it as open 24 hours.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Al Dokki St (Chill Out station)",
+    "lat": 30.0431513,
+    "lng": 31.210978,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "17079",
+    "website": "https://www.facebook.com/Aalgnani1",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/12913139103",
+      "url": "https://www.openstreetmap.org/node/12913139103"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-ahl-el-yemen",
+    "name": "Ahl El Yemen",
+    "localName": "أهل اليمن",
+    "cityId": "giza",
+    "district": "Dokki",
+    "category": "restaurant",
+    "tags": [
+      "Yemeni"
+    ],
+    "featured": false,
+    "description": "Yemeni restaurant on Al Dokki Street.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "63 Al Dokki St",
+    "lat": 30.0402345,
+    "lng": 31.2112632,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201212002005",
+    "website": "https://www.facebook.com/ahlelyemeneg/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6788748061",
+      "url": "https://www.openstreetmap.org/node/6788748061"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-andrea",
+    "name": "Andrea",
+    "cityId": "giza",
+    "district": "Al Haram",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian",
+      "Grill"
+    ],
+    "featured": false,
+    "description": "Egyptian grill restaurant on the Mariouteya canal near Al Haram. OpenStreetMap has limited details for this branch.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Kafr Nassar",
+    "lat": 29.9994195,
+    "lng": 31.141951,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/1618861653",
+      "url": "https://www.openstreetmap.org/node/1618861653"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-location-cafe",
+    "name": "Location Cafe",
+    "cityId": "giza",
+    "district": "Mohandessin",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Café on Gameat El Dewal El Arabeya Street in Mohandessin serving coffee, sandwiches and pizza (as listed on OpenStreetMap).",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "13 Gameat El Dewal El Arabeya St",
+    "lat": 30.0548471,
+    "lng": 31.2025013,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201211187777",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6771435270",
+      "url": "https://www.openstreetmap.org/node/6771435270"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-el-mastaba",
+    "name": "El Mastaba",
+    "localName": "المصطبه",
+    "cityId": "giza",
+    "district": "Dokki",
+    "category": "cafe",
+    "tags": [
+      "Desserts"
+    ],
+    "featured": false,
+    "description": "Café and pastry shop in Dokki listed on OpenStreetMap as open 24 hours.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "2 Mohamed Saleh St",
+    "lat": 30.0407592,
+    "lng": 31.2089154,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201144755294",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6782862827",
+      "url": "https://www.openstreetmap.org/node/6782862827"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-caf",
+    "name": "Caf",
+    "cityId": "giza",
+    "district": "Pyramids area",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Coffee shop near the Giza Pyramids.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Bani Sofyan St",
+    "lat": 29.9754028,
+    "lng": 31.1405385,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 5 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-17:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201226026106",
+    "website": "https://www.cafcafeeg.com",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/11962649660",
+      "url": "https://www.openstreetmap.org/node/11962649660"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-ziznia",
+    "name": "Ziznia",
+    "cityId": "giza",
+    "district": "Bein El Sarayat",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Café on Murad Street, Giza, listed on OpenStreetMap as open 24 hours.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Mourad St",
+    "lat": 30.0162032,
+    "lng": 31.2128602,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/4303630290",
+      "url": "https://www.openstreetmap.org/node/4303630290"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "giz-hala-cafe",
+    "name": "Hala Cafe",
+    "cityId": "giza",
+    "district": "Al Haram",
+    "category": "cafe",
+    "tags": [
+      "Pastry"
+    ],
+    "featured": false,
+    "description": "Café and pâtisserie at the start of Al Haram Street.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "1 Al Haram St",
+    "lat": 29.9870284,
+    "lng": 31.1410129,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": "https://www.facebook.com/Exceptionpatissier",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/10563863056",
+      "url": "https://www.openstreetmap.org/node/10563863056"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-mohamed-ahmed",
+    "name": "Mohamed Ahmed",
+    "localName": "محمد أحمد",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian",
+      "Ful & falafel"
+    ],
+    "featured": true,
+    "description": "Famous Alexandrian ful and falafel restaurant near Raml Station, also serving hummus and Egyptian bread.",
+    "images": [
+      "assets/images/places/alx-mohamed-ahmed-1.jpg",
+      "assets/images/places/alx-mohamed-ahmed-2.jpg",
+      "assets/images/places/alx-mohamed-ahmed-3.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/alx-mohamed-ahmed-1.jpg",
+        "author": "Marsupium",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fast_food_restaurant_at_Ramleh_Station,_Alexandria.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/alx-mohamed-ahmed-2.jpg",
+        "author": "Marsupium",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foul_Mohamed_Ahmed_-_dishes.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/alx-mohamed-ahmed-3.jpg",
+        "author": "Marsupium",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Foul_Mohamed_Ahmed_-_foul.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Abd El Fattah El Hadary St",
+    "lat": 31.2001582,
+    "lng": 29.9006059,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "12 PM – 12 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 12:00-24:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/2284013278",
+      "url": "https://www.openstreetmap.org/node/2284013278"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-chez-gaby",
+    "name": "Chez Gaby au Ritrovo",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "restaurant",
+    "tags": [
+      "Italian",
+      "Pizza"
+    ],
+    "featured": false,
+    "description": "Long-running Italian pizzeria on El Horreya Road in central Alexandria.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "22 El Horreya Rd",
+    "lat": 31.1969893,
+    "lng": 29.9023916,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "2 PM – 11 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 14:00-23:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+2034874404",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/9392047217",
+      "url": "https://www.openstreetmap.org/node/9392047217"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-asmak-shaaban",
+    "name": "Asmak Shaaban",
+    "localName": "اسماك شعبان",
+    "cityId": "alexandria",
+    "district": "Mansheya",
+    "category": "restaurant",
+    "tags": [
+      "Seafood"
+    ],
+    "featured": false,
+    "description": "Seafood restaurant in central Alexandria.",
+    "images": [
+      "assets/images/places/alx-asmak-shaaban-1.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/alx-asmak-shaaban-1.jpg",
+        "author": "لا روسا",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Building,_Alex_009.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Mansheya",
+    "lat": 31.1989528,
+    "lng": 29.8950747,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/7029745285",
+      "url": "https://www.openstreetmap.org/node/7029745285"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-kadoura",
+    "name": "Kadoura",
+    "localName": "قدورة",
+    "cityId": "alexandria",
+    "district": "Gomrok",
+    "category": "restaurant",
+    "tags": [
+      "Seafood"
+    ],
+    "featured": true,
+    "description": "Popular Alexandrian fish restaurant where diners choose fresh seafood to be cooked. The opening hours on OpenStreetMap look incomplete, so they are not shown.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Gomrok El Qadim St",
+    "lat": 31.2022147,
+    "lng": 29.88708,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/4327707934",
+      "url": "https://www.openstreetmap.org/node/4327707934"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-rubinos",
+    "name": "Rubino's",
+    "cityId": "alexandria",
+    "district": "Kafr Abdo",
+    "category": "restaurant",
+    "tags": [
+      "Italian"
+    ],
+    "featured": false,
+    "description": "Italian restaurant on Saint Gene Street.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Saint Gene St",
+    "lat": 31.2255732,
+    "lng": 29.9527908,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "1 PM – 3 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 13:00-03:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201119477764",
+    "website": "https://rubinos-eg.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/14189595018",
+      "url": "https://www.openstreetmap.org/node/14189595018"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-brazilian-coffee",
+    "name": "Brazilian Coffee Stores",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "cafe",
+    "tags": [
+      "Coffee",
+      "Historic"
+    ],
+    "featured": true,
+    "description": "Historic coffee roaster and café on Saad Zaghloul Street in central Alexandria.",
+    "images": [
+      "assets/images/places/alx-brazilian-coffee-1.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/alx-brazilian-coffee-1.jpg",
+        "author": "Marsupium",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brazilian_Coffee_Stores_coffeehouse_in_Saad_Zaghloul_Street,_Alexandria_at_night.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "44 Saad Zaghloul St",
+    "lat": 31.1997556,
+    "lng": 29.8994347,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/5784657562",
+      "url": "https://www.openstreetmap.org/node/5784657562"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-delices",
+    "name": "Délices",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "cafe",
+    "tags": [
+      "Desserts",
+      "Historic"
+    ],
+    "featured": false,
+    "description": "Historic Alexandrian patisserie and café near Raml Station with indoor and outdoor seating.",
+    "images": [
+      "assets/images/places/alx-delices-1.jpg",
+      "assets/images/places/alx-delices-2.jpg",
+      "assets/images/places/alx-delices-3.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/alx-delices-1.jpg",
+        "author": "Marsupium",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Délices_at_Saad_Zaghloul_square_in_Alexandria_01.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/alx-delices-2.jpg",
+        "author": "Marsupium",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Délices_Patisserie_01.jpg",
+        "representative": false
+      },
+      {
+        "path": "assets/images/places/alx-delices-3.jpg",
+        "author": "Marsupium",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Délices_Patisserie_03.jpg",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Saad Zaghloul St",
+    "lat": 31.200051,
+    "lng": 29.8997651,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 11 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-23:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+2034861432",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/5784653134",
+      "url": "https://www.openstreetmap.org/node/5784653134"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-athineos",
+    "name": "Athineos",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "cafe",
+    "tags": [
+      "Historic",
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Historic Greek-founded café near Raml Station.",
+    "images": [
+      "assets/images/places/alx-athineos-1.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/alx-athineos-1.jpg",
+        "author": "Jpatokal",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexandria_Athineos.JPG",
+        "representative": false
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Geish Rd",
+    "lat": 31.2020693,
+    "lng": 29.9010592,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+2034860421",
+    "website": "http://athineos.4t.com",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/9388509222",
+      "url": "https://www.openstreetmap.org/node/9388509222"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-trianon",
+    "name": "Trianon",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "cafe",
+    "tags": [
+      "Historic",
+      "Desserts"
+    ],
+    "featured": false,
+    "description": "Historic café and patisserie at Raml Station.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Saad Zaghloul St",
+    "lat": 31.2007616,
+    "lng": 29.9004926,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6591808485",
+      "url": "https://www.openstreetmap.org/node/6591808485"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "alx-cafe-de-la-paix",
+    "name": "Café de la Paix",
+    "cityId": "alexandria",
+    "district": "Raml Station",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Café on El Geish Road (the Corniche) with outdoor seating.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "202 El Geish Rd",
+    "lat": 31.2026841,
+    "lng": 29.9019829,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+2034868938",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/9407937891",
+      "url": "https://www.openstreetmap.org/node/9407937891"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-buffalo-burger",
+    "name": "Buffalo Burger – Mansoura",
+    "cityId": "mansoura",
+    "district": "Mit Talkha",
+    "category": "restaurant",
+    "tags": [
+      "Burgers"
+    ],
+    "featured": false,
+    "description": "Mansoura branch of the Egyptian burger chain Buffalo Burger on El Gomhouria Street.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Gomhouria St",
+    "lat": 31.0457202,
+    "lng": 31.3540727,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "11 AM – 3 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 11:00-03:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "19914",
+    "website": "https://buffaloburger.com/",
+    "menuUrl": "https://buffaloburger.com/menu",
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3116650274",
+      "url": "https://www.openstreetmap.org/node/3116650274"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-el-baghl",
+    "name": "El Baghl El Kobra",
+    "localName": "مطاعم البغل الكبرى",
+    "cityId": "mansoura",
+    "district": "Mit Talkha",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian",
+      "Breakfast"
+    ],
+    "featured": false,
+    "description": "Mansoura restaurant known for Egyptian breakfast dishes such as ful and falafel.",
+    "images": [
+      "assets/images/places/man-el-baghl-1.jpg"
+    ],
+    "photoCredits": [
+      {
+        "path": "assets/images/places/man-el-baghl-1.jpg",
+        "author": "Tarboosh",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ful_Mudammas.jpg",
+        "representative": true
+      }
+    ],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Galaa St",
+    "lat": 31.0408239,
+    "lng": 31.3651274,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20502218035",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3118641497",
+      "url": "https://www.openstreetmap.org/node/3118641497"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-al-sabahy",
+    "name": "Al Sabahy",
+    "cityId": "mansoura",
+    "district": "Kafr El Badamas",
+    "category": "restaurant",
+    "tags": [
+      "Seafood"
+    ],
+    "featured": false,
+    "description": "Long-standing Mansoura restaurant on Suez Canal Street, known for seafood.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Suez Canal St",
+    "lat": 31.0491869,
+    "lng": 31.3963439,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3119668283",
+      "url": "https://www.openstreetmap.org/node/3119668283"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-fatatri-domyati",
+    "name": "Fatatri Al Domyati",
+    "localName": "فطاطري الدمياطي",
+    "cityId": "mansoura",
+    "district": "El Hawar",
+    "category": "restaurant",
+    "tags": [
+      "Feteer"
+    ],
+    "featured": false,
+    "description": "Feteer (Egyptian layered pastry) and pizza shop in Mansoura.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Madina El Monawara St",
+    "lat": 31.0328027,
+    "lng": 31.3700662,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201001654034",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/9325231293",
+      "url": "https://www.openstreetmap.org/node/9325231293"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-ramadan-kababgy",
+    "name": "Ramadan El Kababgy El Waheed",
+    "localName": "رمضان الكبابجى الوحيد",
+    "cityId": "mansoura",
+    "district": "Mit Talkha",
+    "category": "restaurant",
+    "tags": [
+      "Grill"
+    ],
+    "featured": false,
+    "description": "Kebab and grill restaurant on El Gomhouria Street. OpenStreetMap has limited details.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Gomhouria St",
+    "lat": 31.0468371,
+    "lng": 31.3731072,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3119635527",
+      "url": "https://www.openstreetmap.org/node/3119635527"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "man-coffee-shop-company",
+    "name": "Coffee Shop Company",
+    "cityId": "mansoura",
+    "district": "Mit Talkha",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Mansoura branch of the Coffee Shop Company café chain. OpenStreetMap has limited details.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Mashaya El Sofleya",
+    "lat": 31.0454683,
+    "lng": 31.3504648,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/5550153496",
+      "url": "https://www.openstreetmap.org/node/5550153496"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-barbouni",
+    "name": "Barbouni",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "restaurant",
+    "tags": [
+      "Seafood"
+    ],
+    "featured": true,
+    "description": "Seafood restaurant in Hurghada.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Sheraton St",
+    "lat": 27.2086984,
+    "lng": 33.8455135,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "12 PM – 1 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 12:00-01:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201111500841",
+    "website": "https://barbouni.foodics.online/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/13960250440",
+      "url": "https://www.openstreetmap.org/node/13960250440"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-granada",
+    "name": "Granada",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "restaurant",
+    "tags": [
+      "International"
+    ],
+    "featured": false,
+    "description": "International restaurant in Hurghada.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Sheraton St",
+    "lat": 27.2067384,
+    "lng": 33.8471922,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "9 AM – 4 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 09:00-04:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201025144220",
+    "website": "https://www.granadahurghada.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/12323772002",
+      "url": "https://www.openstreetmap.org/node/12323772002"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-gaucho",
+    "name": "Gaucho Steak House",
+    "cityId": "hurghada",
+    "district": "Touristic Villages",
+    "category": "restaurant",
+    "tags": [
+      "Steak",
+      "Grill"
+    ],
+    "featured": false,
+    "description": "Steak house in Hurghada, open in the evenings.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Youssef Afifi St",
+    "lat": 27.1868068,
+    "lng": 33.8294351,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "3:30 PM – 12 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 15:30-24:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": "https://gaucho-hurghada.com/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/6275175583",
+      "url": "https://www.openstreetmap.org/node/6275175583"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-felfela",
+    "name": "Felfela Hurghada",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian"
+    ],
+    "featured": false,
+    "description": "Hurghada branch of Felfela on Sheraton Road serving Egyptian food.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Sheraton St",
+    "lat": 27.2059277,
+    "lng": 33.8483715,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8:30 AM – 11:59 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:30-23:59",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "way/188324779",
+      "url": "https://www.openstreetmap.org/way/188324779"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-seashell",
+    "name": "Seashell Beach Restaurant & Cafe",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "restaurant",
+    "tags": [
+      "Seafood",
+      "Burgers"
+    ],
+    "featured": true,
+    "description": "Beach restaurant and café in Hurghada serving breakfast, seafood, pizza, pasta and burgers. The menu shown here is copied from its own online menu.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Sheraton St",
+    "lat": 27.2111018,
+    "lng": 33.8443962,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 4 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-04:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201094861636",
+    "website": "https://menu.apetitomenu.com/SEASHELLBEACHRESTAURANT",
+    "menuUrl": "https://menu.apetitomenu.com/SEASHELLBEACHRESTAURANT",
+    "menu": [
+      {
+        "id": "hrg-seashell-m001",
+        "name": "American Breakfast",
+        "description": "2 eggs cooked in your preferred way with sausage and mashed potatoes and 3 pieces of pancakes with a portion of butter",
+        "price": 230,
+        "category": "Breakfast Meals",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m002",
+        "name": "Continental breakfast",
+        "description": "Croissant with toast served with Creamy cheese, butter, honey, yogurt, and jam.",
+        "price": 230,
+        "category": "Breakfast Meals",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m003",
+        "name": "English breakfast",
+        "description": "2 eggs cooked according to the customer's desire, and sausage, and beef bacon, and fresh mushrooms, and red beans, and 2 slices of toasted bread.",
+        "price": 355,
+        "category": "Breakfast Meals",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m004",
+        "name": "Oriental breakfast",
+        "description": "Foul, falafel, eggplant with vinegar and garlic and with onion and with tomato, fried potatoes, feta cheese with tomato, and Egyptian bread.",
+        "price": 170,
+        "category": "Breakfast Meals",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m005",
+        "name": "Cheese with Tomatoes",
+        "description": "",
+        "price": 50,
+        "category": "Breakfast Platters",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m006",
+        "name": "Fava Beans",
+        "description": "stdClass",
+        "price": 60,
+        "category": "Breakfast Platters",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m007",
+        "name": "Falafel",
+        "description": "",
+        "price": 30,
+        "category": "Breakfast Platters",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m008",
+        "name": "Mushroom Cream Soup",
+        "description": "Cooking cream and milk and onion and celery and mushrooms and a bite of bread with garlic.",
+        "price": 145,
+        "category": "Soup",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m009",
+        "name": "Chicken Cream Soup",
+        "description": "Cooking cream and milk and onion and celery and pieces of chicken and pieces of crouton bread.",
+        "price": 185,
+        "category": "Soup",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m010",
+        "name": "Chicken (Caesar Salad)",
+        "description": "Pieces of grilled chicken breast with iceberg lettuce and pieces of toasted bread, Caesar sauce and Parmesan cheese.",
+        "price": 195,
+        "category": "Salads",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m011",
+        "name": "Greek Salad",
+        "description": "Pieces of cucumber, tomato, lettuce, red onion, olives, colored peppers, onion slices, feta cheese with olive oil and thyme.",
+        "price": 95,
+        "category": "Salads",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m012",
+        "name": "Caesar Salad",
+        "description": "Pieces of iceberg lettuce and toasted bread, Caesar sauce and Parmesan cheese.",
+        "price": 115,
+        "category": "Salads",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m013",
+        "name": "Margherita",
+        "description": "Tomato sauce with mozzarella cheese and thyme.",
+        "price": 195,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m014",
+        "name": "Quattro Formaggi",
+        "description": "Tomato sauce with four types of cheese, mozzarella, Roquefort, and processed cheese triangles.",
+        "price": 295,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m015",
+        "name": "Salami",
+        "description": "Tomato sauce with mozzarella cheese and salami.",
+        "price": 345,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m016",
+        "name": "Vegetables",
+        "description": "Tomato sauce with mozzarella cheese, colored peppers, onion, fresh mushrooms, and olives.",
+        "price": 255,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m017",
+        "name": "Chicken barbecue",
+        "description": "Tomato sauce with mozzarella cheese, pieces of chicken breast, and barbecue sauce.",
+        "price": 320,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m018",
+        "name": "Chicken Ranch",
+        "description": "Tomato sauce with mozzarella cheese, pieces of chicken breast, and ranch sauce.",
+        "price": 335,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m019",
+        "name": "Tuna",
+        "description": "Tomato sauce, Mozzarella Cheese, tuna.",
+        "price": 495,
+        "category": "Pizza",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m020",
+        "name": "Pomodoro",
+        "description": "Spaghetti pasta with red sauce and Parmesan cheese.",
+        "price": 125,
+        "category": "Pasta",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m021",
+        "name": "Crispy Chicken",
+        "description": "Pasta with white cream sauce, crispy chicken breast pieces, and Parmesan cheese.",
+        "price": 265,
+        "category": "Pasta",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m022",
+        "name": "Bolognese",
+        "description": "Pasta with red sauce, minced beef, and Parmesan cheese.",
+        "price": 235,
+        "category": "Pasta",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m023",
+        "name": "Alfredo",
+        "description": "Pasta with white cream sauce, pieces of chicken breast, fresh mushrooms, and Parmesan cheese.",
+        "price": 335,
+        "category": "Pasta",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m024",
+        "name": "Classic Burger",
+        "description": "150 Grams of grilled beef with Iceberg,Fresh onions and Tomatoes, served with French Fries.",
+        "price": 195,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m025",
+        "name": "Beef Bacon Burger",
+        "description": "150 Grams of grilled beef with grilled Beef Bacon Slice, Iceberg, Fresh onions and Tomatoes, served with French Fries.",
+        "price": 255,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m026",
+        "name": "Cheese Burger",
+        "description": "150 Grams of grilled beef with Cheddar Cheese, Iceberg, Fresh onions and Tomatoes, served with French Fries.",
+        "price": 215,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m027",
+        "name": "Mushroom Burger",
+        "description": "150 Grams of grilled beef with Fresh Mushrooms, Iceberg, Fresh onions and Tomatoes, served with French Fries.",
+        "price": 245,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m028",
+        "name": "Grilled Chicken Burger",
+        "description": "150 Grams of grilled Chicken breasts with Iceberg, Fresh onions and Tomatoes, served with French Fries.",
+        "price": 215,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m029",
+        "name": "Crispy Chicken Burger",
+        "description": "150 Grams of deep fried crispy Chicken breasts with Iceberg, Fresh onions and Tomatoes, served with French Fries.",
+        "price": 225,
+        "category": "Burgers",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m030",
+        "name": "Chicken Shawarma",
+        "description": "150 Grams of Chicken breast fine cuts, Mix of colored Bell Peppers,Onions, Iceberg, Mayonnaise in French Baguette served with Pickles and French Fries.",
+        "price": 255,
+        "category": "Sandwiches",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m031",
+        "name": "Grilled Sausage",
+        "description": "150 Grams of Grilled beef sausage with Onions, Mix of colored bell Peppers, watercress and Tahini Sauce in French Baguette, served with pickles and French Fries.",
+        "price": 220,
+        "category": "Sandwiches",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m032",
+        "name": "Crispy Chicken",
+        "description": "150 Grams of deep Fried Crispy Chicken with Iceberg, Mayonnaise,Ranch sauce in French Baguette, served with pickles and French Fries.",
+        "price": 265,
+        "category": "Sandwiches",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m033",
+        "name": "Mozzarella Cheese",
+        "description": "",
+        "price": 50,
+        "category": "Extras",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m034",
+        "name": "Barbecue Sauce",
+        "description": "",
+        "price": 15,
+        "category": "Extras",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m035",
+        "name": "Parmesan Cheese",
+        "description": "",
+        "price": 35,
+        "category": "Extras",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m036",
+        "name": "Ranch Sauce",
+        "description": "",
+        "price": 30,
+        "category": "Extras",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m037",
+        "name": "Mayonnaise",
+        "description": "",
+        "price": 15,
+        "category": "Extras",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m038",
+        "name": "Matcha",
+        "description": "(A blend of frappe powder, ice, milk, and matcha, topped with whipped cream)",
+        "price": 235,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m039",
+        "name": "Taro",
+        "description": "(A blend of frappe powder, ice, milk, and taro, topped with whipped cream)",
+        "price": 235,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m040",
+        "name": "Peanut Butter",
+        "description": "(A blend of frappe powder, ice, milk, and peanut butter, topped with crushed nuts and whipped cream)",
+        "price": 235,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m041",
+        "name": "Pistachio Matcha",
+        "description": "(A blend of frappe powder, ice, milk, matcha, and pistachio sauce, topped with pistachio nuts and whipped cream)",
+        "price": 275,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m042",
+        "name": "Three Red",
+        "description": "(Watermelon, strawberries, and Raspberry with Squizz Stick )",
+        "price": 145,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m043",
+        "name": "Tropical Sunshine",
+        "description": "(Passion fruit, pineapple, mint, and lemon and Tapioca boba)",
+        "price": 165,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m044",
+        "name": "Royal Mint",
+        "description": "(A blend of kiwi And mint with Apple juice, and Peach)",
+        "price": 195,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m045",
+        "name": "Mango Peach",
+        "description": "A blend of mango and peach, topped with vanilla ice cream.",
+        "price": 195,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m046",
+        "name": "Seashell Mocktail",
+        "description": "(Ice cream Vanilla, strawberries, banana, blueberries, and Tapioca boba with whipped cream)",
+        "price": 215,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m047",
+        "name": "Pina Colada cherry",
+        "description": "(Coconut , pineapple , Cream ,cherry)",
+        "price": 215,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m048",
+        "name": "Kiwi Ginger",
+        "description": "(Lemon, mint, kiwi, and ginger)",
+        "price": 220,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m049",
+        "name": "Monkey Mocktail",
+        "description": "(Kiwi, mango, and passion fruit)",
+        "price": 255,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m050",
+        "name": "Avocado Pistachio",
+        "description": "A blend of avocado, milk, and mastic ice cream, with pistachio sauce and nuts, garnished with vanilla ice cream.",
+        "price": 285,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m051",
+        "name": "Power Green",
+        "description": "(Kiwi, dates, Crushed nuts, milk, and honey)",
+        "price": 285,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m052",
+        "name": "Green",
+        "description": "(A blend of avocado, juice And slices apple, and honey)",
+        "price": 325,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m053",
+        "name": "Mango Coconut Mocktail",
+        "description": "A blend of fresh mango juice, coconut milk, and vanilla.",
+        "price": 250,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m054",
+        "name": "Mango Kiwi Mocktail",
+        "description": "(Kiwi, mango)",
+        "price": 250,
+        "category": "Mocktail",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m055",
+        "name": "ChocoBerry",
+        "description": "(A blend of Milk, Nutella, strawberry juice, and cheese cream with a layer of milk foam and boba.)",
+        "price": 155,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m056",
+        "name": "Red Grape",
+        "description": "(A blend of Red grapes juice, strawberry puree, and cheese cream with a layer of milk foam and boba.)",
+        "price": 160,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m057",
+        "name": "Orange Passion",
+        "description": "(A blend of Orange juice, passion fruit puree, and cheese cream with a layer of milk foam and boba.)",
+        "price": 170,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m058",
+        "name": "Brown Sugar Coffee",
+        "description": "(A blend of Milk, brown sugar Syrup, Espresso Shot Longo, and cheese cream with a layer of milk foam and boba.)",
+        "price": 205,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m059",
+        "name": "Flower Boba",
+        "description": "(A blend of milk, rose and lavender syrup, and blueberry Puree and cheese cream with a layer of milk foam and boba.)",
+        "price": 195,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m060",
+        "name": "CinnaNana",
+        "description": "(A blend of Peanut butter and cinnamon, Milk ,Caramel sauce, , and cheese cream with a layer of milk foam and boba.)",
+        "price": 185,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m061",
+        "name": "Strawberry Taro",
+        "description": "(A blend of Taro, Strawberry juice, raspberry purée, and cheese cream with a layer of milk foam and boba.)",
+        "price": 255,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m062",
+        "name": "Berry Bliss Matcha",
+        "description": "(A blend of natural matcha, Red grapes juice, Blueberry purée, and cheese cream with a layer of milk foam and boba.)",
+        "price": 260,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m063",
+        "name": "Jungle Matcha",
+        "description": "(A blend of natural matcha, orange juice, passion fruit purée, and cheese cream with a layer of milk foam and boba.)",
+        "price": 275,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m064",
+        "name": "Oreo Taro",
+        "description": "(A blend of Taro, Milk, Oreo, Blueberry Puree, and cheese cream with a layer of milk foam and boba.)",
+        "price": 285,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m065",
+        "name": "Dragon Acai",
+        "description": "(A blend of Red grapes juice, Dragon Fruit puree, and Acai, and cheese cream with a layer of milk foam and boba.)",
+        "price": 395,
+        "category": "Iced Boba Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m066",
+        "name": "Bubblegum Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with bubblegum syrup and candy strip, topped with Candy bar.)",
+        "price": 295,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m067",
+        "name": "Sunshine Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with pomegranate syrup and passion fruit purée.)",
+        "price": 225,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m068",
+        "name": "Three Red Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with watermelon syrup and strawberry And Raspberry puree.)",
+        "price": 215,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m069",
+        "name": "Fire Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with mango and pineapple puree, topped with a chili-salt.)",
+        "price": 270,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m070",
+        "name": "Mystic Blue Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with blue curacao syrup and coconut puree, topped with Elderflower Syrup.)",
+        "price": 235,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m071",
+        "name": "Dirty Energy",
+        "description": "(A blend of energy drink, ginger syrup, vanilla, lemon pieces, mint leaves, and rosemary with Blue Curaçao syrup and Dragon fruit purée, Acai.)",
+        "price": 340,
+        "category": "Mocktail Energy Drink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m072",
+        "name": "Brown sugar Taro Latte",
+        "description": "(A blend of taro and brown sugar with the option of full-fat or skimmed milk.)",
+        "price": 165,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m073",
+        "name": "Taro Coffee",
+        "description": "(A blend of taro And Espresso Shot with the option of full-fat or skimmed milk.)",
+        "price": 145,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m074",
+        "name": "Taro Cream cheese",
+        "description": "(A blend of taro covered with cream cheese with the option of full-fat or skimmed milk.)",
+        "price": 185,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m075",
+        "name": "Taro Coconut Latte",
+        "description": "(A blend of taro With Coconut milk.)",
+        "price": 155,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m076",
+        "name": "Taro Lavender",
+        "description": "(A blend of taro With the option of full-fat or skimmed milk, Lavender Syrup.)",
+        "price": 175,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m077",
+        "name": "Taro Dream blended",
+        "description": "(A blend of taro, banana, and coconut milk, topped with smooth vanilla ice cream.)",
+        "price": 215,
+        "category": "Iced Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m078",
+        "name": "Brown sugar Taro Latte",
+        "description": "(A blend of taro and brown sugar with the option of full-fat or skimmed milk.)",
+        "price": 195,
+        "category": "Hot Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m079",
+        "name": "Taro Coconut Latte",
+        "description": "(A blend of Taro and coconut milk.)",
+        "price": 235,
+        "category": "Hot Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m080",
+        "name": "Taro White Chocolate",
+        "description": "(A blend of taro, milk, and white chocolate with whipped cream.)",
+        "price": 195,
+        "category": "Hot Taro Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m081",
+        "name": "Purple Samurai",
+        "description": "(A blend of natural matcha, red grape juice, and blueberry purée with the option to add tapioca boba.)",
+        "price": 195,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m082",
+        "name": "Nutcha",
+        "description": "(A blend of natural matcha, coconut milk, peanut butter, caramel sauce, and crushed nuts with the option to add tapioca boba.)",
+        "price": 295,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m083",
+        "name": "Latte",
+        "description": "(A blend of natural matcha, full-fat or skimmed milk, with the option to add tapioca boba.)",
+        "price": 195,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m084",
+        "name": "Clear",
+        "description": "(A blend of natural matcha and water.)",
+        "price": 125,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m085",
+        "name": "Coconut Harmony",
+        "description": "(A blend of natural matcha with cream Chesse and coconut water.)",
+        "price": 195,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m086",
+        "name": "Matcha Dream blended",
+        "description": "(A blend of Matcha, banana, and coconut milk, topped with smooth vanilla ice cream.)",
+        "price": 235,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m087",
+        "name": "Strawberry Matcha Cold Foam",
+        "description": "A blend of natural matcha, strawberry purée, and your choice of milk, with the option to add tapioca boba, topped with magical milk cream.",
+        "price": 250,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m088",
+        "name": "Vanilla Matcha Blended",
+        "description": "A blend of natural matcha, vanilla, and your choice of milk, with the option to add tapioca boba.",
+        "price": 265,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m089",
+        "name": "White Chocolate Matcha Latte",
+        "description": "(A blend of natural matcha, White Chocolate Sauce, with the option to add tapioca boba.)",
+        "price": 265,
+        "category": "Iced Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m090",
+        "name": "Brown Sugar Matcha Latte",
+        "description": "(A blend of natural matcha with brown sugar and the option of full-fat or skimmed milk.)",
+        "price": 225,
+        "category": "Hot Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m091",
+        "name": "Matcha Ginger",
+        "description": "(A blend of natural matcha, water, fresh ginger, and honey.)",
+        "price": 195,
+        "category": "Hot Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m092",
+        "name": "Matcha Coconut Latte",
+        "description": "(A blend of natural matcha and coconut milk.)",
+        "price": 275,
+        "category": "Hot Matcha Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m093",
+        "name": "Nutella Skillet",
+        "description": "(Fresh, warm cookie filled with Nutella chocolate and crushed hazelnuts, served with soft vanilla ice cream.)",
+        "price": 195,
+        "category": "Skillet Cookies",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m094",
+        "name": "Lotus Skillet",
+        "description": "(Fresh, warm cookie filled with Lotus sauce and biscuit crumbs, served with soft vanilla ice cream.)",
+        "price": 195,
+        "category": "Skillet Cookies",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m095",
+        "name": "Pistachio Skillet",
+        "description": "(Fresh, warm cookie filled with pistachio sauce and crushed pistachios, served with soft vanilla ice cream.)",
+        "price": 295,
+        "category": "Skillet Cookies",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m096",
+        "name": "Kinder Skillet",
+        "description": "(Fresh, warm cookie filled with Kinder chocolate, served with soft vanilla ice cream.)",
+        "price": 225,
+        "category": "Skillet Cookies",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m097",
+        "name": "Spanish Fruit Salad",
+        "description": "(A mix of chopped fruits, condensed milk, And Crushed Nuts with whipped cream)",
+        "price": 365,
+        "category": "Fruit Salad",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m098",
+        "name": "Fresh Fruit Salad",
+        "description": "(A salad of fresh fruits with a scoop of ice cream Vanilla)",
+        "price": 240,
+        "category": "Fruit Salad",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m099",
+        "name": "Waffle Bounty",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with cheese cream, white chocolate, shredded coconut, and Bounty chocolate pieces.)",
+        "price": 225,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m100",
+        "name": "Waffle Cream Brulee",
+        "description": "(Two waffle layers filled with Cream Brulee with the option to add vanilla ice cream and topped with a layer of caramelized sugar)",
+        "price": 280,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m101",
+        "name": "Waffle Lotus",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with Lotus sauce and pieces.)",
+        "price": 120,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m102",
+        "name": "Waffle Oreo",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with dark chocolate sauce, white chocolate, and Oreo pieces.)",
+        "price": 135,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m103",
+        "name": "Waffle Brownies",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with dark chocolate sauce and brownie pieces.)",
+        "price": 145,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m104",
+        "name": "Waffle Kinder",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with Kinder chocolate sauce and pieces.)",
+        "price": 175,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m105",
+        "name": "Waffle caramel",
+        "description": "(A crispy, fluffy waffle with the option to add vanilla ice cream, topped with caramel sauce, crushed nuts, and marshmallow pieces.)",
+        "price": 175,
+        "category": "Waffles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m106",
+        "name": "Plain Vanilla (With cone biscuits)",
+        "description": "",
+        "price": 65,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m107",
+        "name": "Oreo",
+        "description": "(Vanilla ice cream with white chocolate sauce, grated chocolate, Oreo pieces, and Kono Bites)",
+        "price": 75,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m108",
+        "name": "Hohos",
+        "description": "(Vanilla ice cream with dark chocolate sauce,grated chocolate, Hohos pieces, and Kono Bites)",
+        "price": 75,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m109",
+        "name": "Kinder",
+        "description": "(Vanilla ice cream with Kinder sauce, grated chocolate, and Kinder pieces and Kono Bites)",
+        "price": 110,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m110",
+        "name": "Boba",
+        "description": "(Vanilla ice cream, Brown sugar syrup, boba tapioca, and Kono bites With Honey Comb)",
+        "price": 145,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m111",
+        "name": "KitKat",
+        "description": "(Vanilla ice cream with Nutella sauce, grated hazelnuts, and KitKat and Kono Bites)",
+        "price": 135,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m112",
+        "name": "Bounty",
+        "description": "(Vanilla ice cream with white chocolate sauce, grated coconut, Bounty pieces, and Kono Bites)",
+        "price": 135,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m113",
+        "name": "Snickers",
+        "description": "(Vanilla ice cream with caramel sauce, peanut butter, Snickers pieces, and Kono Bites)",
+        "price": 175,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m114",
+        "name": "Crunchy",
+        "description": "(Vanilla ice cream with white chocolate sauce, Choco Bello balls, Maltesers, and Kono Bites)",
+        "price": 75,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m115",
+        "name": "Lotus",
+        "description": "(Vanilla ice cream with Lotus sauce and Lotus biscuits and Kono Bites)",
+        "price": 75,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m116",
+        "name": "Fruit Puree",
+        "description": "(Vanilla ice cream with Fruit puree of your choice and Kono Bites)",
+        "price": 105,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m117",
+        "name": "Brownie",
+        "description": "(Vanilla ice cream, Brownie cake crumbs, Chocolate Chips, and Kono Bites)",
+        "price": 105,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m118",
+        "name": "Salted Caramel Pretzel",
+        "description": "(Vanilla ice cream with salted caramel Syrup, crushed pretzels, and Kono Bites)",
+        "price": 115,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m119",
+        "name": "Strawberry Cheesecake",
+        "description": "(Vanilla ice cream with strawberry Puree with Cream Cheese, cheesecake crumbles, and Kono Bites)",
+        "price": 125,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m120",
+        "name": "Dubai Dream",
+        "description": "(Vanilla ice cream, Kunafa with pistachios, crushed pistachios, and Kono Bites)",
+        "price": 135,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m121",
+        "name": "Galaxy",
+        "description": "(Vanilla ice cream with Nutella sauce, Crushed hazelnut , and Galaxy and Kono Bites)",
+        "price": 145,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m122",
+        "name": "Tiramisu",
+        "description": "(Vanilla ice cream with Cream Cheese, espresso with ladyfinger and cocoa, and Kono Bites)",
+        "price": 195,
+        "category": "Soft Serve Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m123",
+        "name": "White Chocolate",
+        "description": "Velvety white chocolate adorned with chocolate chips.",
+        "price": 135,
+        "category": "Tacos Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m124",
+        "name": "Nutella",
+        "description": "Rich Nutella topping, finished with crunchy hazelnuts.",
+        "price": 155,
+        "category": "Tacos Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m125",
+        "name": "Lotus",
+        "description": "Creamy Lotus spread covered in crumbled biscuits.",
+        "price": 155,
+        "category": "Tacos Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m126",
+        "name": "Kinder",
+        "description": "A rich Kinder topping, covered with silky Kinder sauce and crushed chocolate pieces.",
+        "price": 185,
+        "category": "Tacos Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m127",
+        "name": "Pistachio",
+        "description": "Luxurious pistachio sauce with a medley of chopped nuts.",
+        "price": 195,
+        "category": "Tacos Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m128",
+        "name": "Pancake Creme Brulee",
+        "description": "(A deluxe pancake dish featuring three layers filled with crème brûlée and topped with caramelized brown sugar, and the option to add fruit with the purchaser's money.)",
+        "price": 295,
+        "category": "Dessert",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m129",
+        "name": "Mini Pancakes Pistachio",
+        "description": "(12 pieces of mini pancakes topped with pistachio sauce and nuts.)",
+        "price": 295,
+        "category": "Dessert",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m130",
+        "name": "Mini Pancakes Cream Brulee",
+        "description": "(12 pieces of mini pancakes topped with creme brulee cream and caramelized brown sugar.)",
+        "price": 240,
+        "category": "Dessert",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m131",
+        "name": "Pancake Morning",
+        "description": "(A deluxe pancake dish featuring three layers topped with natural honey and unsalted butter, with the option to add fruit.)",
+        "price": 285,
+        "category": "Dessert",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m132",
+        "name": "Dessert Symphony Plate",
+        "description": "(pieces of mini pancakes and HoHos crepe sushi pieces, served with a bowl of Nutella sauce and strawberry puree, along with fruit pieces, mixed nuts, and Soft vanilla ice cream.)",
+        "price": 395,
+        "category": "Dessert",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m133",
+        "name": "Crunchy Lotus Ice Roll",
+        "description": "(A soft crepe filled with vanilla ice cream, wrapped in rich Lotus sauce, and topped with crispy Choco Bello.)",
+        "price": 195,
+        "category": "Crepe Ice Rolls – Crepe Filled with Vanilla Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m134",
+        "name": "Galaxy Oreo Ice Roll",
+        "description": "(A crepe stuffed with vanilla ice cream and blended with smooth Galaxy chocolate and crunchy Oreo cookies.)",
+        "price": 295,
+        "category": "Crepe Ice Rolls – Crepe Filled with Vanilla Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m135",
+        "name": "Mixed Berry Bliss Ice Roll",
+        "description": "(A fruity delight! Crepe filled with vanilla ice cream and a refreshing mix of strawberries, blueberries, and raspberries.)",
+        "price": 195,
+        "category": "Crepe Ice Rolls – Crepe Filled with Vanilla Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m136",
+        "name": "Pina Colada Paradise Ice Roll",
+        "description": "(A tropical escape! Crepe filled with vanilla ice cream and blended with pineapple and coconut for a refreshing taste.)",
+        "price": 215,
+        "category": "Crepe Ice Rolls – Crepe Filled with Vanilla Ice Cream",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m137",
+        "name": "Cream Brulee Roll",
+        "description": "(A soft crepe roll filled with creamy Cream Brulee and topped with a caramelized sugar crust)",
+        "price": 255,
+        "category": "Crepe Rolls – Soft Crepe Wrapped with Delicious Fillings",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m138",
+        "name": "Banana Pretzel Caramel Roll",
+        "description": "(A crepe roll stuffed with banana slices and crunchy pretzels, drizzled with golden caramel sauce.)",
+        "price": 155,
+        "category": "Crepe Rolls – Soft Crepe Wrapped with Delicious Fillings",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m139",
+        "name": "Dubai Roll",
+        "description": "(A luxurious crepe roll stuffed with knafeh and pistachios, coated in rich Nutella With Pistachio Sauce.)",
+        "price": 295,
+        "category": "Crepe Rolls – Soft Crepe Wrapped with Delicious Fillings",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m140",
+        "name": "Fettuccine Cookies",
+        "description": "(Crepe fettuccine mixed with crunchy cookies pieces and served with a scoop of Vanilla ice cream, chocolate Chips)",
+        "price": 265,
+        "category": "Fettuccine Crepe",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m141",
+        "name": "Fettuccine Oreo Delight",
+        "description": "(Crepe fettuccine tossed with Choco Pillow,Oreo Cookie, white and dark chocolate sauce, and served with vanilla ice cream.)",
+        "price": 265,
+        "category": "Fettuccine Crepe",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m142",
+        "name": "Fettuccine Kinder Dream",
+        "description": "(Soft crepe fettuccine covered in Sauce And chocolate Kinder, paired with vanilla ice cream.)",
+        "price": 295,
+        "category": "Fettuccine Crepe",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m143",
+        "name": "Fettuccine Pistachio",
+        "description": "(Crepe fettuccine topped with rich sauce And Nuts pistachio and served with vanilla ice cream.)",
+        "price": 315,
+        "category": "Fettuccine Crepe",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m144",
+        "name": "Fettuccine Crepe",
+        "description": "(Crepe fettuccine with your choice of Nutella, Lotus, or white chocolate sauce, served with vanilla ice cream.)",
+        "price": 255,
+        "category": "Fettuccine Crepe",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m145",
+        "name": "Plain",
+        "description": "(A blend of premium sahlab, full-fat milk)",
+        "price": 75,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m146",
+        "name": "Mixed Nuts Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, and mixed nuts)",
+        "price": 130,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m147",
+        "name": "Fruit Puree Crush apple Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, and apple or orange puree)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m148",
+        "name": "Fruit Puree Crush orange Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, and apple or orange puree)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m149",
+        "name": "Lotus Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, and Lotus sauce and biscuits)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m150",
+        "name": "Snickers Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, caramel sauce, peanut butter, and Snickers pieces)",
+        "price": 165,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m151",
+        "name": "Chocolate Sahlab Oreo",
+        "description": "(A blend of premium sahlab, full-fat milk, dark chocolate sauce, and Oreo or HoHos pieces)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m152",
+        "name": "Chocolate Sahlab HoHos",
+        "description": "(A blend of premium sahlab, full-fat milk, dark chocolate sauce, and Oreo or HoHos pieces)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m153",
+        "name": "Nutella Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, Nutella sauce, and crushed hazelnuts)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m154",
+        "name": "Banana & Apple Fruit Sahlab",
+        "description": "(A blend of premium sahlab, full-fat milk, and fresh apple and banana pieces)",
+        "price": 125,
+        "category": "Sahlab",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m155",
+        "name": "Hot Chocolate Berry",
+        "description": "&#34;Chocolate Sauce With Puree Fruit And Chocolate Chips&#34;",
+        "price": 185,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m156",
+        "name": "Hot Chocolate",
+        "description": "(Hot chocolate, With your choice of white chocolate , Nutella chocolate , or dark chocolate.)",
+        "price": 175,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m157",
+        "name": "Seashell Hot chocolate",
+        "description": "(Hot chocolate Nutella with whipped cream, white chocolate sauce ,and your choice of Kinder or KitKat chocolate pieces)",
+        "price": 280,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m158",
+        "name": "Hot Chocolate marshmallow",
+        "description": "Dark Hot Chocolate with marshmallows.",
+        "price": 195,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m159",
+        "name": "Hot Chocolate Cookies Or Brownies",
+        "description": "(Dark Hot Chocolate, With your choice of cookie or brownie chunks & syrup, topped with whipped cream.)",
+        "price": 295,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m160",
+        "name": "Hot Chocolate Tiramisu",
+        "description": "(A blend of hot Nutella chocolate and Coffee, topped with tiramisu cream, ladyfinger biscuits, and cocoa.)",
+        "price": 295,
+        "category": "Hot chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m161",
+        "name": "Iced Chocolate berry",
+        "description": "chocolate Sauce with puree Fruit And chocolate Chips",
+        "price": 155,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m162",
+        "name": "Iced Chocolate",
+        "description": "(A blend of chocolate frappe powder, milk, and your choice of chocolate sauce, topped with crushed chocolate.)",
+        "price": 115,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m163",
+        "name": "Iced Chocolate Cookies Or Brownies",
+        "description": "(A blend of chocolate frappe powder, milk, dark chocolate sauce, and chocolate chips, with your choice of cookie or brownie pieces and syrup.)",
+        "price": 195,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m164",
+        "name": "Iced Chocolate Avocado",
+        "description": "( A blend of chocolate frappe powder, milk, dark chocolate sauce, crushed chocolate, and banana.)",
+        "price": 295,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m165",
+        "name": "Iced Chocolate Banana Power",
+        "description": "(A blend of chocolate frappe powder, banana, milk, Dark chocolate, and peanut butter And Crushed Nuts)",
+        "price": 195,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m166",
+        "name": "Iced Chocolate marshmallow",
+        "description": "(A blend of chocolate frappe powder, milk, dark chocolate sauce, and marshmallows.)",
+        "price": 155,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m167",
+        "name": "SeaShell Iced Chocolate",
+        "description": "(A blend of chocolate frappe powder ,Nutella sauce ,and your choice of Kinder or KitKat chocolate pieces, with whipped cream)",
+        "price": 295,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m168",
+        "name": "Iced Chocolate Tiramisu",
+        "description": "(A blend of chocolate frappe powder, Nutella Chocolate And Coffee, Topped With Tiramisu Cream, Ladyfinger Biscuits, And Cocoa.)",
+        "price": 215,
+        "category": "Iced Chocolate",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m169",
+        "name": "Iced Tea Limon",
+        "description": "(Lemon slices and fresh mint leaves with lemon Syrup, Sugar Syrup)",
+        "price": 105,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m170",
+        "name": "Iced Tea sun",
+        "description": "(Lemon slices and fresh mint leaves with orange Juice, peach Puree, lemon Syrup)",
+        "price": 125,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m171",
+        "name": "Iced Tea Magic",
+        "description": "( Lemon slices and fresh mint leaves with Lavender and Rose, Soda water)",
+        "price": 165,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m172",
+        "name": "Iced Tea flavor",
+        "description": "( Lemon slices and fresh mint leaves, Sugar Syrup with Puree)",
+        "price": 115,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m173",
+        "name": "Iced Tea brown sugar",
+        "description": "A blend of tea, brown sugar Syrup, with the option of full-fat or skimmed milk.",
+        "price": 95,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m174",
+        "name": "Iced Tea Jasmine Pearl",
+        "description": "A blend of Jasmine Green tea, Coconut milk , and with the option to add tapioca boba with The Elderflower Syrup, Honey.",
+        "price": 155,
+        "category": "Art Of Tea Iced",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m175",
+        "name": "Chocolate Coffee",
+        "description": "(Turkish chocolate coffee with full-fat or skimmed milk, with your choice of sugar)",
+        "price": 85,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m176",
+        "name": "Coffee Latte",
+        "description": "(A smooth blend of single Colombian espresso with full-fat or skimmed milk, for a creamy and balanced taste)",
+        "price": 95,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m177",
+        "name": "Hazelnut Coffee",
+        "description": "(Turkish hazelnut coffee with full-fat or skimmed milk, with your choice of sugar)",
+        "price": 95,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m178",
+        "name": "Flat White",
+        "description": "(double Colombian espresso with smooth and creamy milk foam, a light texture, and a strong coffee taste)",
+        "price": 105,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m179",
+        "name": "Flat White Special",
+        "description": "(Uses 3 rich ristreto Colombian espressos with smooth and creamy milk foam, a thick texture without strong Bitterness, and a balanced taste between coffee and milk)",
+        "price": 155,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m180",
+        "name": "French Coffee",
+        "description": "(Plain light Turkish coffee with full-fat or skimmed milk, with your choice of sugar)",
+        "price": 75,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m181",
+        "name": "Hot Americano Black",
+        "description": "(Double Brazilian espresso diluted with hot water)",
+        "price": 85,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m182",
+        "name": "Mocha Coffee",
+        "description": "(Long Brazilian espresso with milk and your choice of Nutella chocolate or dark chocolate or white chocolate)",
+        "price": 105,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m183",
+        "name": "Espresso Affogato",
+        "description": "(Double Brazilian espresso with vanilla soft serve ice cream)",
+        "price": 115,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m184",
+        "name": "Cappuccino",
+        "description": "(Double Colombian espresso with full-fat or skimmed milk)",
+        "price": 125,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m185",
+        "name": "Salted Caramel Latte",
+        "description": "(Single Brazilian espresso, full-fat or skimmed milk, and salted caramel syrup)",
+        "price": 135,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m186",
+        "name": "Bonbon Coffee",
+        "description": "(Longo Brazilian espresso, Condensed milk with raspberries Puree, whipped cream, and Jelly candy)",
+        "price": 155,
+        "category": "Espresso & Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m187",
+        "name": "Spanish Coffee Latte",
+        "description": "(Longo Brazilian espresso with full-fat milk and condensed milk)",
+        "price": 175,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m188",
+        "name": "Lotus Cottee",
+        "description": "(Longo Brazilian espresso with full-fat or skimmed milk, Lotus sauce and biscuit)",
+        "price": 120,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m189",
+        "name": "StrawChoco Coffee",
+        "description": "(Longo Brazilian espresso with full-fat or skimmed milk, dark chocolate sauce, and strawberry purée)",
+        "price": 120,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m190",
+        "name": "Latte Macchiato Caramel",
+        "description": "(Longo Brazilian espresso with full-fat or skimmed milk, caramel sauce, vanilla syrup, and caramel syrup)",
+        "price": 130,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m191",
+        "name": "Peanut Butter Caramel Coffee",
+        "description": "(Longo Brazilian espresso with milk, peanut butter, caramel sauce, and crushed nuts)",
+        "price": 155,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m192",
+        "name": "Pistachio Coffee",
+        "description": "(Longo Brazilian espresso with full-fat or skimmed milk, pistachio sauce and nuts)",
+        "price": 185,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m193",
+        "name": "Cookies & Brownie Coffee (With whipped cream)",
+        "description": "(Longo Brazilian espresso with full-fat or skimmed milk, dark chocolate sauce, chocolate chips, and syrup)",
+        "price": 195,
+        "category": "Seashell Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m194",
+        "name": "Iced Spanish Coffee Latte",
+        "description": "(Single Brazilian espresso with full-fat or skimmed milk and condensed milk)",
+        "price": 175,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m195",
+        "name": "Iced Coffee StrawChoco Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, dark chocolate sauce, and strawberry puree)",
+        "price": 155,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m196",
+        "name": "Iced Coffee Lotus Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, Lotus sauce, and Lotus biscuit)",
+        "price": 175,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m197",
+        "name": "Iced Coffee Boba Frappe (with whipped cream)",
+        "description": "(Blended mix of Coffee powder with milk, tapioca boba, and brown sugar syrup)",
+        "price": 215,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m198",
+        "name": "Iced Coffee Peanut Butter caramel Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, caramel sauce, peanut butter, and crushed nuts)",
+        "price": 195,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m199",
+        "name": "Iced Coffee cookies Or Brownie Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, dark chocolate sauce, chocolate chips, syrup, and cookie or brownie)",
+        "price": 205,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m200",
+        "name": "Iced Coffee pistachio Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, pistachio sauce, and pistachio nuts)",
+        "price": 225,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m201",
+        "name": "Iced Americano Black",
+        "description": "(Double Brazilian espresso with ice and water, with your choice of sugar or without)",
+        "price": 85,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m202",
+        "name": "Iced Latte Caramel Frappe",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, and caramel sauce)",
+        "price": 130,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m203",
+        "name": "Iced Coffee Mocha Frappe (Nutella - Dark - White)",
+        "description": "(Blended mix of Single Brazilian espresso with milk, vanilla powder, and chocolate sauce of your choice)",
+        "price": 155,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m204",
+        "name": "Iced Espresso Macchiato Caramel",
+        "description": "(Longo Brazilian espresso with vanilla and caramel syrup, milk foam layer topped with caramel sauce)",
+        "price": 155,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m205",
+        "name": "Iced Salted Caramel Latte Frappe (With Honey Comb)",
+        "description": "(Blended mix of single Brazilian espresso with milk, vanilla powder, salted caramel syrup, topped with caramel sauce and honeycomb)",
+        "price": 185,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m206",
+        "name": "Iced Latte Tiramisu",
+        "description": "(A blend of milk, espresso, and tiramisu cream, topped with ladyfinger biscuits and cocoa.)",
+        "price": 195,
+        "category": "Iced Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m207",
+        "name": "Maltesers",
+        "description": "(A blend of frappe powder, ice, milk, and Maltesers chocolate, topped with dark chocolate sauce)",
+        "price": 105,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m208",
+        "name": "Oreo",
+        "description": "(A blend of frappe powder, ice, milk, and Oreo biscuits, topped with dark chocolate sauce)",
+        "price": 130,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m209",
+        "name": "Kit Kat",
+        "description": "(A blend of frappe powder, ice, milk, and Kit Kat chocolate, topped with Nutella sauce and crushed hazelnuts)",
+        "price": 165,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m210",
+        "name": "Kinder",
+        "description": "(A blend of frappe powder, ice, milk, and Kinder chocolate, topped with Kinder sauce)",
+        "price": 175,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m211",
+        "name": "Cream Brulee",
+        "description": "(A blend of frappe powder, ice, milk, crème brûlée, and caramelized brown sugar, topped with honeycomb)",
+        "price": 185,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m212",
+        "name": "Snickers",
+        "description": "(A blend of frappe powder, ice, milk, Snickers chocolate, and peanut butter, topped with caramel sauce and crushed nuts)",
+        "price": 215,
+        "category": "Frappe Coffee Or Without Coffee",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m213",
+        "name": "Cider",
+        "description": "&#34;Hot juice drink with cloves and cinnamon, with your choice of preferred flavor from: (Apple - pineapple - Red grapes - Orange lemon)",
+        "price": 95,
+        "category": "Hot Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m214",
+        "name": "Vitamin C",
+        "description": "(Juava Juice & Orange juice & Lemon & Honey)",
+        "price": 105,
+        "category": "Hot Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m215",
+        "name": "Pashon Ginger",
+        "description": "(Passionfruit & Ginger & Lemon)",
+        "price": 135,
+        "category": "Hot Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m216",
+        "name": "Orange Ginger",
+        "description": "(Orange juice & Kiwi & Ginger & Lemon)",
+        "price": 135,
+        "category": "Hot Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m217",
+        "name": "Mango Ginger",
+        "description": "(Mango & Ginger & Lemon)",
+        "price": 135,
+        "category": "Hot Drinks",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m218",
+        "name": "English Breakfast Tea",
+        "description": "(Plain – with Mint – or with Clove)",
+        "price": 50,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m219",
+        "name": "Earl Grey Tea",
+        "description": "",
+        "price": 50,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m220",
+        "name": "Green Tea",
+        "description": "",
+        "price": 50,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m221",
+        "name": "Fruit tea",
+        "description": "(Blueberries Or Strawberry)",
+        "price": 50,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m222",
+        "name": "Yasmine Tea",
+        "description": "stdClass",
+        "price": 50,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m223",
+        "name": "Karak Tea with Milk",
+        "description": "stdClass",
+        "price": 95,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m224",
+        "name": "Milk Tea",
+        "description": "stdClass",
+        "price": 70,
+        "category": "Art Of Tea Hot",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m225",
+        "name": "Banana Milk",
+        "description": "(A blend of banana, sugar, milk, and vanilla ice cream)",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m226",
+        "name": "Lemon",
+        "description": "- Lemon Plain & Mint",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m227",
+        "name": "Cantaloupe Milk",
+        "description": "(A blend of cantaloupe, sugar, milk, and vanilla ice cream)",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m228",
+        "name": "Watermelon",
+        "description": "- Plain & Mint",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m229",
+        "name": "Florida",
+        "description": "(Layered juice of mango, strawberry, and guava)",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m230",
+        "name": "Classic",
+        "description": "(Strawberry Or Guava Or Mango Or Orange)",
+        "price": 115,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m231",
+        "name": "Avocado Milk",
+        "description": "(A blend of avocado, full-fat milk, and condensed milk, garnished with honey and rosemary.)",
+        "price": 195,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m232",
+        "name": "Kiwi",
+        "description": "- Plain & Mint",
+        "price": 195,
+        "category": "Fresh Juice",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m233",
+        "name": "Watermelon",
+        "description": "- Plain & Mint",
+        "price": 145,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m234",
+        "name": "Classic",
+        "description": "-Choose Your Flavor Smoothie (Mango, Strawberry, Orange, Guava) (Iced blend of fresh juice, fruit purée, and sugar, garnished with rosemary and dried fruits)",
+        "price": 145,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m235",
+        "name": "Mixed Berry with Squizz Stick",
+        "description": "(Iced blend of pure red grape juice, blueberry & raspberry purée, Stick Ice Cream squeeze, and sugar, garnished with rosemary and dried strawberry)",
+        "price": 165,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m236",
+        "name": "Red Storm",
+        "description": "(Iced blend of fresh strawberry juice, cherry purée, pomegranate syrup, and sugar, garnished with rosemary and dried strawberries)",
+        "price": 165,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m237",
+        "name": "PinaColada",
+        "description": "(Iced blend of pure pineapple juice, pineapple purée, coconut, and sugar, garnished with rosemary, dried pineapple, and shredded coconut)",
+        "price": 165,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m238",
+        "name": "Kiwi",
+        "description": "- Plain & Mint",
+        "price": 215,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m239",
+        "name": "Lemon",
+        "description": "- Plain & Mint",
+        "price": 115,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m240",
+        "name": "Peach",
+        "description": "(Iced blend of peach juice, peach purée, and sugar, garnished with rosemary and dried peach slices)",
+        "price": 135,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m241",
+        "name": "Apple",
+        "description": "(Iced blend of pure apple juice, apple purée, and sugar, garnished with rosemary and dried apple slices)",
+        "price": 135,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m242",
+        "name": "Pineapple",
+        "description": "(Iced blend of pure pineapple juice, pineapple purée, and sugar, garnished with rosemary and dried pineapple slices)",
+        "price": 145,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m243",
+        "name": "Berry Bliss",
+        "description": "(Iced blend of red grape Pure juice and blueberry purée, Sugar, garnished with rosemary and dried strawberry slices)",
+        "price": 145,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m244",
+        "name": "Forever",
+        "description": "(Iced blend of fresh orange juice, passion fruit purée, lemon, and sugar, garnished with rosemary and a dried orange slice)",
+        "price": 155,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m245",
+        "name": "Acai",
+        "description": "(Iced Blend Of Red Grape Pure juice, Acai, and sugar, garnished with rosemary and dried Strawberry slices)",
+        "price": 335,
+        "category": "Smoothies",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m246",
+        "name": "Berry Bliss",
+        "description": "(A blend of ice cream, Red grapes Juice and blueberry Puree)",
+        "price": 135,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m247",
+        "name": "BiscoChoco",
+        "description": "(A blend of ice cream, milk, Biskrem biscuits, chocoBello,dark chocolate)",
+        "price": 145,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m248",
+        "name": "Orange Cookies",
+        "description": "(A blend of ice cream Vanilla, milk, Orange Puree, and cookies And White chocolate, Chocolate Ships)",
+        "price": 165,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m249",
+        "name": "Cookies Or Brownies",
+        "description": "(Mix of vanilla ice cream, milk, syrup, biscuit or cake, topped with dark chocolate and chocolate chips.)",
+        "price": 180,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m250",
+        "name": "Pretzel",
+        "description": "(A blend of ice cream Vanilla, milk, pretzel, salted caramel, and banana)",
+        "price": 185,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m251",
+        "name": "Bubble gum",
+        "description": "(A blend of ice cream vanilla, milk, Raspberry Puree, syrup and pieces bubblegum, topped with Strip candy And Marshmallow)",
+        "price": 195,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m252",
+        "name": "Kit Kat Cinnamon",
+        "description": "(A blend of ice cream, milk, and cinnamon with Kit Kat, Nutella Sauce, Crushed hazelnuts)",
+        "price": 195,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m253",
+        "name": "Lotus (With Whipped cream)",
+        "description": "",
+        "price": 225,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m254",
+        "name": "Chocolate",
+        "description": "(Nutella Chocolate Or Dark Chocolate Or Chocolate White)",
+        "price": 115,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m255",
+        "name": "Oreo Or Hoho's Chocolate",
+        "description": "(A blend of vanilla ice cream, Oreo Or Hohos, milk, and Dark chocolate)",
+        "price": 135,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m256",
+        "name": "Classic",
+        "description": "(Mango Or Strawberry Or Vanilla Or Caramel)",
+        "price": 145,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m257",
+        "name": "Coffee Honey Comb",
+        "description": "(A blend of vanilla ice cream and single-origin Brazilian espresso, garnished with brown sugar syrup and honeycomb)",
+        "price": 165,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m258",
+        "name": "Seashell",
+        "description": "(A blend of ice cream Vanilla, milk, blue curacao, passion fruit, and mango with Tapioca Boba)",
+        "price": 195,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m259",
+        "name": "Sandwich Shock",
+        "description": "(Vanilla milkshake with brown sugar Syrup, espresso shot, and a big surprise on top, ice cream sandwich)",
+        "price": 185,
+        "category": "Milkshakes",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m260",
+        "name": "Berry Bliss (Red Grapes And BlueBerry)",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, blueberry purée, and red grape juice, garnished with a strawberry slice and pomelo lemon)",
+        "price": 135,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m261",
+        "name": "Watermelon",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and watermelon, garnished with a slice of pomelo lemon)",
+        "price": 145,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m262",
+        "name": "Pina Colada",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, purée, coconut flakes, and pineapple, garnished with a slice of pineapple and pomelo lemon)",
+        "price": 155,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m263",
+        "name": "Bubblegum",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and bubble gum, garnished with candy strips, jelly pieces, and a slice of pomelo lemon)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m264",
+        "name": "Raspberry Rose",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, rose, and red berry purée, garnished with a slice of pomelo lemon and dried rose petals)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m265",
+        "name": "Apple",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and apple purée, garnished with an apple slice and pomelo lemon)",
+        "price": 175,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m266",
+        "name": "Classic",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and green mint, garnished with a slice of pomelo lemon)",
+        "price": 125,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m267",
+        "name": "Mango",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and mango purée, garnished with a slice of pomelo lemon)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m268",
+        "name": "Blue Rose",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, rose, and blue curaçao, garnished with a slice of pomelo lemon and dried rose petals)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m269",
+        "name": "Forever",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, passion fruit purée, and orange juice, garnished with an orange slice and pomelo lemon)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m270",
+        "name": "Pineapple",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and pineapple purée, garnished with a slice of pomelo lemon and a slice of pineapple)",
+        "price": 165,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m271",
+        "name": "Boba Tapioca",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, your choice of fruit purée, and tapioca boba, garnished with a slice of pomelo lemon and dried fruits)",
+        "price": 215,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m272",
+        "name": "Brazilian Lemonade",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and Spanish Sauce, garnished with an pomelo lemon)",
+        "price": 230,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m273",
+        "name": "Dragon fruit",
+        "description": "(A mix of soda with lemon slices, mint, rosemary, Caribbean syrup, and Dragon fruit puree, garnished with an pomelo lemon)",
+        "price": 230,
+        "category": "Mojito",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m274",
+        "name": "Small Water",
+        "description": "stdClass",
+        "price": 20,
+        "category": "Water & Softdrink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m275",
+        "name": "SoftDrink",
+        "description": "stdClass",
+        "price": 60,
+        "category": "Water & Softdrink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m276",
+        "name": "Soda Club Water",
+        "description": "",
+        "price": 70,
+        "category": "Water & Softdrink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m277",
+        "name": "Red Bull",
+        "description": "stdClass",
+        "price": 95,
+        "category": "Water & Softdrink",
+        "type": "drink",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m278",
+        "name": "Cheese cake Plain",
+        "description": "Toppings and Sauces are available With Extra Charge",
+        "price": 90,
+        "category": "Cheesecake",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m279",
+        "name": "Honey Cake",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m280",
+        "name": "Carrot Cake",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m281",
+        "name": "Red Velvet",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m282",
+        "name": "Nutella Cake",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m283",
+        "name": "Chocolate Cake",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m284",
+        "name": "Oreo Cake",
+        "description": "",
+        "price": 120,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m285",
+        "name": "Molten Cake",
+        "description": "",
+        "price": 140,
+        "category": "Cakes Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m286",
+        "name": "Classic Tiramisu",
+        "description": "",
+        "price": 102,
+        "category": "Tiramisu",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m287",
+        "name": "Nutella Tart",
+        "description": "",
+        "price": 90,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m288",
+        "name": "Lotus Tart",
+        "description": "",
+        "price": 90,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m289",
+        "name": "Walnut Tart",
+        "description": "",
+        "price": 120,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m290",
+        "name": "Profiteroles Nutella",
+        "description": "",
+        "price": 120,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m291",
+        "name": "Profiteroles Lotus",
+        "description": "",
+        "price": 120,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m292",
+        "name": "Profiteroles Kinder",
+        "description": "",
+        "price": 120,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m293",
+        "name": "Babai Padaria",
+        "description": "stdClass",
+        "price": 120,
+        "category": "Tarts And Profiteroles",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m294",
+        "name": "Nutella Éclair",
+        "description": "",
+        "price": 120,
+        "category": "Eclairs",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m295",
+        "name": "Lotus Éclair",
+        "description": "",
+        "price": 120,
+        "category": "Eclairs",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m296",
+        "name": "Kinder Éclair",
+        "description": "",
+        "price": 120,
+        "category": "Eclairs",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m297",
+        "name": "San Sebastian cake",
+        "description": "",
+        "price": 140,
+        "category": "Special Desserts Padaria",
+        "type": "food",
+        "image": null
+      },
+      {
+        "id": "hrg-seashell-m298",
+        "name": "Triletcha Padaria",
+        "description": "stdClass",
+        "price": 120,
+        "category": "Special Desserts Padaria",
+        "type": "food",
+        "image": null
+      }
+    ],
+    "menuSource": "Restaurant's own online menu (https://menu.apetitomenu.com/SEASHELLBEACHRESTAURANT)",
+    "menuCheckedOn": "2026-12-18",
+    "menuNote": "Prices exclude 14% tax and 12% service, as stated on the menu.",
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/13474172557",
+      "url": "https://www.openstreetmap.org/node/13474172557"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-caravan",
+    "name": "Caravan Specialty Coffee",
+    "cityId": "hurghada",
+    "district": "El Kawther",
+    "category": "cafe",
+    "tags": [
+      "Specialty coffee"
+    ],
+    "featured": true,
+    "description": "Specialty coffee shop in the El Kawther district of Hurghada.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Moataz Bellah St",
+    "lat": 27.1946485,
+    "lng": 33.82534,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "8 AM – 2 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 08:00-02:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201140025571",
+    "website": "https://linktr.ee/CaravanSpecialtyCoffee",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/13461853543",
+      "url": "https://www.openstreetmap.org/node/13461853543"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-faraon",
+    "name": "Faraon Cafe",
+    "localName": "فرعون كافيه",
+    "cityId": "hurghada",
+    "district": "Arabia",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Coffee shop in Hurghada.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Bahr St",
+    "lat": 27.2431808,
+    "lng": 33.8429965,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "7 AM – 2 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 07:00-02:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201001516011",
+    "website": "https://meconnect.ru/Faraon.Cafe",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/12320708201",
+      "url": "https://www.openstreetmap.org/node/12320708201"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-carlitos",
+    "name": "Carlito's Cafe",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Café in Hurghada, listed on OpenStreetMap as open until early morning.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Sheraton St",
+    "lat": 27.2047573,
+    "lng": 33.8483368,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "7 AM – 5 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 07:00-05:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20653453704",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/9010794185",
+      "url": "https://www.openstreetmap.org/node/9010794185"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-skazka",
+    "name": "Skazka Cafe",
+    "cityId": "hurghada",
+    "district": "Sakkala",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Café in Hurghada.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Hadaba",
+    "lat": 27.2138536,
+    "lng": 33.8393715,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "9 AM – 11:55 PM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 09:00-23:55",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/7925584368",
+      "url": "https://www.openstreetmap.org/node/7925584368"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "hrg-layaly-zaman",
+    "name": "Layaly Zaman",
+    "localName": "ليالى زمان",
+    "cityId": "hurghada",
+    "district": "Old Town (El Dahar)",
+    "category": "cafe",
+    "tags": [
+      "Traditional"
+    ],
+    "featured": false,
+    "description": "Traditional café on El Wafaa Street, listed on OpenStreetMap as open 24 hours.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Wafaa St",
+    "lat": 27.2522973,
+    "lng": 33.8307012,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/4546294689",
+      "url": "https://www.openstreetmap.org/node/4546294689"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-fares",
+    "name": "Fares Seafood",
+    "cityId": "sharm",
+    "district": "Old Sharm",
+    "category": "restaurant",
+    "tags": [
+      "Seafood"
+    ],
+    "featured": true,
+    "description": "Well-known seafood restaurant in Sharm El Sheikh's Old Market where you choose fresh fish to be cooked.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Old Market",
+    "lat": 27.8663363,
+    "lng": 34.2933186,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/4876526521",
+      "url": "https://www.openstreetmap.org/node/4876526521"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-el-masrien",
+    "name": "El Masrien",
+    "cityId": "sharm",
+    "district": "Old Sharm",
+    "category": "restaurant",
+    "tags": [
+      "Egyptian"
+    ],
+    "featured": false,
+    "description": "Egyptian restaurant in Sharm El Sheikh's Old Market.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Malek El Bahrain St",
+    "lat": 27.8658892,
+    "lng": 34.2937701,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/8078864065",
+      "url": "https://www.openstreetmap.org/node/8078864065"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-meras-green-house",
+    "name": "Mera's Green House",
+    "cityId": "sharm",
+    "district": "Hadaba",
+    "category": "restaurant",
+    "tags": [
+      "Italian",
+      "Sushi"
+    ],
+    "featured": false,
+    "description": "Restaurant serving Italian dishes, sushi, noodles and breakfast (as listed on OpenStreetMap).",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Khaled Abou Seif St",
+    "lat": 27.8538168,
+    "lng": 34.3012792,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "Open 24 hours"
+      }
+    ],
+    "openingHoursRaw": "24/7",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+201100446406",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/13717657808",
+      "url": "https://www.openstreetmap.org/node/13717657808"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-tre-sessanta",
+    "name": "Tre-Sessanta 360°",
+    "cityId": "sharm",
+    "district": "Old Sharm",
+    "category": "restaurant",
+    "tags": [
+      "Italian",
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Italian restaurant and coffee shop in Sharm El Sheikh.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Mohamed El Yamany St",
+    "lat": 27.859776,
+    "lng": 34.2893473,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/13824807408",
+      "url": "https://www.openstreetmap.org/node/13824807408"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-onions",
+    "name": "Onions",
+    "localName": "أنينز",
+    "cityId": "sharm",
+    "district": "Nabq (Shark's Bay)",
+    "category": "restaurant",
+    "tags": [],
+    "featured": false,
+    "description": "Restaurant in Sharm El Sheikh. OpenStreetMap has limited details.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Sheikh Zayed St",
+    "lat": 27.9576461,
+    "lng": 34.3674716,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": "+20693600050",
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/4763873221",
+      "url": "https://www.openstreetmap.org/node/4763873221"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-brazilian-coffee",
+    "name": "Brazilian Coffee Store",
+    "localName": "متجر القهوة البرازيلي",
+    "cityId": "sharm",
+    "district": "Old Sharm",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Coffee shop on Malek El Bahrain Street with outdoor seating and takeaway.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "Malek El Bahrain St",
+    "lat": 27.8674471,
+    "lng": 34.2936868,
+    "openingHours": [
+      {
+        "days": "Every day",
+        "hours": "10 AM – 1 AM"
+      }
+    ],
+    "openingHoursRaw": "Mo-Su 10:00-01:00",
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": null,
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/12919751501",
+      "url": "https://www.openstreetmap.org/node/12919751501"
+    },
+    "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "ssh-starbucks",
+    "name": "Starbucks",
+    "localName": "ستاربكس",
+    "cityId": "sharm",
+    "district": "Old Sharm",
+    "category": "cafe",
+    "tags": [
+      "Coffee"
+    ],
+    "featured": false,
+    "description": "Starbucks branch in Sharm El Sheikh.",
+    "images": [],
+    "photoCredits": [],
+    "rating": null,
+    "reviewCount": null,
+    "ratingSource": null,
+    "ratingCheckedOn": null,
+    "address": "El Market St",
+    "lat": 27.8633644,
+    "lng": 34.3092751,
+    "openingHours": [],
+    "openingHoursRaw": null,
+    "priceLevel": null,
+    "avgPrice": null,
+    "phone": null,
+    "website": "https://www.starbucks.eg/",
+    "menuUrl": null,
+    "menu": [],
+    "source": {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "ref": "node/3256364267",
+      "url": "https://www.openstreetmap.org/node/3256364267"
+    },
+    "lastVerified": "2026-12-18"
+  }
+]

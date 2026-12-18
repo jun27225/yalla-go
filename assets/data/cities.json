@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cairo",
+    "name": "Cairo",
+    "tagline": "The city that never sleeps",
+    "lat": 30.0444,
+    "lng": 31.2357,
+    "image": "assets/images/cities/cairo.jpg",
+    "imageCredit": { "author": "MENA Water Review", "license": "CC BY 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nile_and_Cairo_Tower_at_dusk,_Egypt,_2020.jpg" }
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "tagline": "Sea breeze & seafood",
+    "lat": 31.2001,
+    "lng": 29.9187,
+    "image": "assets/images/cities/alexandria.jpg",
+    "imageCredit": { "author": "Francisco Anzola", "license": "CC BY 2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexandria_Corniche_(2346973947).jpg" }
+  },
+  {
+    "id": "giza",
+    "name": "Giza",
+    "tagline": "Dinner with a pyramid view",
+    "lat": 30.0131,
+    "lng": 31.2089,
+    "image": "assets/images/cities/giza.jpg",
+    "imageCredit": { "author": "Benjamin Inbar", "license": "CC BY-SA 4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Giza_Pyramids_Panorama.jpg" }
+  },
+  {
+    "id": "mansoura",
+    "name": "Mansoura",
+    "tagline": "Delta flavors by the Nile",
+    "lat": 31.0409,
+    "lng": 31.3785,
+    "image": "assets/images/cities/mansoura.jpg",
+    "imageCredit": { "author": "Ahmed Al.Badawy", "license": "CC BY-SA 2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flickr_-_HuTect_ShOts_-_Sunset_with_the_Nile_River_-_El.Mansoura_-_Egypt_-_04_04_2010.jpg" }
+  },
+  {
+    "id": "hurghada",
+    "name": "Hurghada",
+    "tagline": "Red Sea sunsets",
+    "lat": 27.2579,
+    "lng": 33.8116,
+    "image": "assets/images/cities/hurghada.jpg",
+    "imageCredit": { "author": "Amr F.Nagy", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hurghada_Marina_001.jpg" }
+  },
+  {
+    "id": "sharm",
+    "name": "Sharm El Sheikh",
+    "tagline": "Resort nights & sea views",
+    "lat": 27.9158,
+    "lng": 34.3300,
+    "image": "assets/images/cities/sharm.jpg",
+    "imageCredit": { "author": "cpadula", "license": "CC BY 2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Naama_Bay_beach_(cropped).jpg" }
+  }
+]
