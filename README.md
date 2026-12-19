@@ -145,3 +145,11 @@ docs/                       data guide, sources, image credits
 | Automated (`flutter test`) | 117 tests pass: data rules, search / filter / sort, links, every screen at small and large phone sizes in light and dark mode, favorites with Undo, profile photo, persistence, no network use |
 | Android emulator (Android 15) | All 12 screens, Maps, directions, dialer, share, swipe-to-remove with Undo, dark mode, and saved data after a restart: checked by hand |
 | Real Android phone (by the team) | Confirmed: offline browsing, favorites, place details, menus, opening Google Maps. Not yet confirmed: calling, sharing, directions, profile photo, data kept after restart |
+
+## Team Members
+
+| Name | GitHub |
+|---|---|
+| Jana Ahmed Fouad | [@jun27225](https://github.com/jun27225) |
+| Amira Saad | [@AmiraSaad747](https://github.com/AmiraSaad747) |
+| Heba | – |
