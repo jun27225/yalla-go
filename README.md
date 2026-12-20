@@ -152,4 +152,4 @@ docs/                       data guide, sources, image credits
 |---|---|
 | Jana Ahmed Fouad | [@jun27225](https://github.com/jun27225) |
 | Amira Saad | [@AmiraSaad747](https://github.com/AmiraSaad747) |
-| Heba | – |
+| Heba | [@iviy0550](https://github.com/iviy0550) |
